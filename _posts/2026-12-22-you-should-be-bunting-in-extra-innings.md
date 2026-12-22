@@ -58,10 +58,6 @@ The estimated average treatment effects were positive across all five approaches
 *Estimates by method with corresponding standard errors and 95% confidence intervals.*
 
 
-{% comment %}
-![ate](/images/buntingATE.jpg)
-{% endcomment %}
-
 The results are particularly interesting because the estimated effects are relatively consistent across the different methods.
 
 The AIPW estimate suggests that bunting increases the home team's probability of winning by approximately **13 percentage points** compared with swinging away.
@@ -78,11 +74,10 @@ There is an important distinction between identifying an association and identif
 
 For example, managerial strategy, player-specific bunting ability, and other contextual factors could influence both treatment assignment and the outcome. To investigate the potential impact of this problem, the analysis also incorporates a sensitivity analysis based on causal effect bounds and the E-value. These techniques provide a framework for examining how violations of the causal assumptions could influence the estimated effect. The results should therefore be interpreted in the context of the assumptions required for causal identification rather than as definitive proof that bunting will improve every team's chances of winning.
 
-## 
+## Closing thoughts
 
-For years, baseball analytics has emphasized the importance of avoiding outs and maximizing run production. This has contributed to the decline of traditional small-ball strategies, including the sacrifice bunt. However, baseball strategy does not exist independently of the rules governing the game.
+For years baseball analytics has emphasized the importance of avoiding outs and maximizing run production. This has contributed to the decline of traditional small-ball strategies, including the sacrifice bunt. However, baseball strategy does not exist independently of the rules governing the game.
 
 The introduction of the ghost runner fundamentally changes the circumstances under which a sacrifice bunt is attempted. With a runner already in scoring position and only one run potentially needed to win, advancing that runner may be considerably more valuable than it would be in other game situations. The findings from this analysis suggest that bunting during the first plate appearance of an extra inning can increase the home team's probability of winning.
 
-More broadly, this example illustrates an important principle: **a strategy that is statistically inefficient under one set of rules may become valuable when the underlying conditions change.**
-Modern baseball analytics should not simply determine which strategies have historically worked. It should continually reassess those strategies as the game evolves.
+More broadly, this example illustrates an important principle: a strategy that is statistically inefficient under one set of rules may become valuable when the underlying conditions change. Modern baseball analytics should not simply determine which strategies have historically worked. It should continually reassess those strategies as the game evolves.
