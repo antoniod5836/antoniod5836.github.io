@@ -4,6 +4,9 @@ url: "https://antoniod5836.github.io"
 baseurl: ""
 
 markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
 #ins_logo: "./bits-logo.png"
 
 tracking_id: #
