@@ -1,8 +1,9 @@
 
 
 
-# Exploring the intersection of statistics, data science, and sports
+# Applications of data science to professional sports
 
+A collection of articles with .....  
 
 ## Recent Articles
 
