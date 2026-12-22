@@ -1,14 +1,4 @@
 
----
-layout: default
-title: "An Introduction to Modern Baseball Analytics"
-date: 2026-12-22
-category: Baseball
-excerpt: "An introduction to modern baseball statistics, player evaluation, and the use of data science in understanding performance."
-permalink: /blog/modern-baseball-analytics/
-
----
-
 # An Introduction to Modern Baseball Analytics
 
 ## Introduction
