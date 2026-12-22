@@ -8,11 +8,12 @@ Baseball has undergone a fundamental transformation over the past two decades. T
 One of the most notable consequences has been the decline of the sacrifice bunt. For decades, bunting was considered an important component of so-called *small-ball*: an offensive strategy built around putting runners in scoring position, advancing them through aggressive base running, and manufacturing runs without relying exclusively on extra-base hits.
 However, modern statistical analysis challenged the effectiveness of this approach. An out is a valuable resource, and sacrificing one to advance a runner does not always generate enough additional run production to justify the cost.As a result, bunting has become increasingly uncommon in modern Major League Baseball (MLB).
 
-But what happens when the rules of the game change? In 2020, MLB introduced a rule placing a runner on second base at the beginning of every extra inning. Often called the *ghost runner*, this rule was designed to increase offensive production and shorten games. This seemingly small change creates an interesting strategic question: **Does bunting become a more effective strategy when a team begins an extra inning with a runner already in scoring position?** In this article, I use causal inference and machine learning methods to investigate whether bunting during the first plate appearance of an extra inning increases the home team's probability of winning.
+But what happens when the rules of the game change? In 2020, MLB introduced a rule placing a runner on second base at the beginning of every extra inning. Often called the *ghost runner*, this rule was designed to increase offensive production and shorten games. This seemingly small change creates an interesting strategic question: Does bunting become a more effective strategy when a team begins an extra inning with a runner already in scoring position? In this article, I use causal inference and machine learning methods to investigate whether bunting during the first plate appearance of an extra inning increases the home team's probability of winning.
 
-## The ghost runner changes the equation
+## Ghost runner 
 
-Under the current extra-inning rules, each team begins its half-inning with a runner on second base. Consider a situation in which the away team fails to score in the top half of an extra inning. The game remains tied, and the home team comes to bat with a runner already on second. The home team now has an opportunity to win the game without necessarily recording a hit.
+Under the current extra-inning rules implemented in 2020, each team begins its half-inning with a runner on second base. Consider a situation in which the away team fails to score in the top half of an extra inning. The game remains tied, and the home team comes to bat with a runner already on second. The home team now has an opportunity to win the game without necessarily recording a hit.
+
 One possible strategy is to sacrifice the first out by bunting, advancing the runner to third base. With a runner on third and fewer than two outs, the home team has several opportunities to score a run and end the game. The logic behind this strategy is straightforward: advancing a runner from second to third may increase the probability of scoring, particularly when a single run is sufficient to win.
 
 However, intuition alone is not enough to establish that bunting is effective. The relevant question is not simply whether teams that bunt tend to win more often. It is whether those same teams would have been less likely to win had they chosen to swing away instead. That distinction is fundamental to causal inference.
@@ -25,7 +26,7 @@ To address this problem, I frame the analysis as an observational causal inferen
 
 The quantity of interest is the **average treatment effect (ATE)**: The difference between the probability of winning if the home team were to bunt and the probability of winning if the home team were to swing away. Of course, we can only observe what actually happened. We cannot simultaneously observe both possible outcomes for the same plate appearance. This is the fundamental problem of causal inference, and it motivates the statistical methods used in the analysis.
 
-## Why machine learning can help
+## Estimation
 
 To estimate the causal effect of bunting, I use several approaches that account for differences between plate appearances in which a bunt is attempted and those in which the batter swings away.
 
@@ -36,9 +37,7 @@ These methods include:
 - **Riesz regression:** Uses a regression-based approach to estimate the weighting function associated with the causal parameter.
 - **Calibrated debiased machine learning (CDML):** Incorporates machine learning and calibration techniques to address challenges associated with practical positivity violations.
 
-The motivation for using multiple estimators is that observational data can present substantial modeling challenges.
-
-In particular, some combinations of player characteristics and game circumstances may make bunting extremely unlikely. These situations can create practical positivity problems, potentially destabilizing conventional inverse probability weighting estimators. Using several approaches allows us to examine whether the estimated effect is consistent across different estimation strategies.
+The motivation for using multiple estimators is that observational data can present substantial modeling challenges. In particular, some combinations of player characteristics and game circumstances may make bunting extremely unlikely. These situations can create practical positivity problems, potentially destabilizing conventional inverse probability weighting estimators. Using several approaches allows us to examine whether the estimated effect is consistent across different estimation strategies.
 
 ## What does the analysis suggest?
 
@@ -79,7 +78,7 @@ There is an important distinction between identifying an association and identif
 
 For example, managerial strategy, player-specific bunting ability, and other contextual factors could influence both treatment assignment and the outcome. To investigate the potential impact of this problem, the analysis also incorporates a sensitivity analysis based on causal effect bounds and the E-value. These techniques provide a framework for examining how violations of the causal assumptions could influence the estimated effect. The results should therefore be interpreted in the context of the assumptions required for causal identification rather than as definitive proof that bunting will improve every team's chances of winning.
 
-## Conclusion: Is small-ball making a comeback?
+## 
 
 For years, baseball analytics has emphasized the importance of avoiding outs and maximizing run production. This has contributed to the decline of traditional small-ball strategies, including the sacrifice bunt. However, baseball strategy does not exist independently of the rules governing the game.
 
