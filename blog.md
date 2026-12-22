@@ -10,8 +10,10 @@ This blog features articles on baseball analytics, basketball analytics, statist
 ## Recent Articles
 
 {% for post in site.posts %}
-### [{{ post.title }}]({{ post.url | relative_url }}) {{ post.date | date: "%B %d, %Y" }} · {{ post.category }}
+### [{{ post.title }}]({{ post.url | relative_url }}) 
 
-{{ post.excerpt }}
+{{ post.date | date: "%B %d, %Y" }} · {{ post.category }}
+
+
 
 {% endfor %}
