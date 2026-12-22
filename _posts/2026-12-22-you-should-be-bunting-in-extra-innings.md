@@ -48,7 +48,7 @@ We identified 958 situations in which the away team failed to score in the top h
 
 The estimated average treatment effects were positive across all five approaches.
 
-| Method | $\widehat{\text{ATE}}$ | SE | 95% CI |
+| Method | ATE | SE | 95% CI |
 | :--- | :---: | :---: | :---: |
 | Augmented inverse probability weighting (AIPW) | 0.13 | 0.03 | (0.06, 0.20) |
 | Calibrated debiased machine learning (CDML) | 0.12 | 0.02 | (0.08, 0.15) |
