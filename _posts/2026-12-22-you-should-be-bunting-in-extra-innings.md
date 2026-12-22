@@ -48,16 +48,20 @@ We identified 958 situations in which the away team failed to score in the top h
 
 The estimated average treatment effects were positive across all five approaches.
 
-| Estimation method | Estimated effect |
-|:---|---:|
-| Augmented inverse probability weighting (AIPW) | 13 percentage points |
-| Calibrated debiased machine learning (CDML) | 12 percentage points |
-| Riesz regression | 14 percentage points |
-| Inverse probability weighting (IPW) | 14 percentage points |
-| Naive comparison | 14 percentage points |
+| Method | $\widehat{\text{ATE}}$ | SE | 95% CI |
+| :--- | :---: | :---: | :---: |
+| `AIPW` | 0.13 | 0.03 | (0.06, 0.20) |
+| `CDML` | 0.12 | 0.02 | (0.08, 0.15) |
+| `riesz` | 0.14 | 0.03 | (0.09, 0.19) |
+| `IPW` | 0.14 | 0.04 | (0.06, 0.23) |
+| `naive` | 0.14 | 0.06 | (0.02, 0.27) |
 
+*Estimates by method with corresponding standard errors and 95% confidence intervals.*
+
+
+{% comment %}
 ![ate](/images/buntingATE.jpg)
-
+{% endcomment %}
 
 The results are particularly interesting because the estimated effects are relatively consistent across the different methods.
 
