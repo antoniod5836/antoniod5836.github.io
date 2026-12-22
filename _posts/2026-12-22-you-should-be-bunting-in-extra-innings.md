@@ -56,6 +56,9 @@ The estimated average treatment effects were positive across all five approaches
 | Inverse probability weighting (IPW) | 14 percentage points |
 | Naive comparison | 14 percentage points |
 
+![Example batting average plot](/images/buntingATE.jpeg)
+
+
 The results are particularly interesting because the estimated effects are relatively consistent across the different methods.
 
 The AIPW estimate suggests that bunting increases the home team's probability of winning by approximately **13 percentage points** compared with swinging away.
