@@ -8,7 +8,7 @@ For example, here's an image to accompany an article about baseball analytics:
 
 ![Baseball analytics](https://images.unsplash.com/photo-1508344928928-7165b0c0ecfc?w=1000)
 
-## A little R code
+## R code
 
 We can also include R code directly in an article. Here's a simple example calculating batting averages:
 
