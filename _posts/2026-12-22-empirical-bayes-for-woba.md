@@ -1,4 +1,5 @@
 ---
+title: Empirical Bayes for WOBA projections
 permalink: /:title/
 ---
 
