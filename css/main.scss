@@ -72,3 +72,26 @@ th, td {
 th {
   font-weight: bold;
 }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: transparent;
+  color: inherit; /* keeps your readable light text */
+}
+
+table th,
+table td {
+  padding: 8px 12px;
+  border: 1px solid #444;
+  background-color: transparent;
+  color: inherit;
+}
+
+table tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.05); /* subtle dark zebra stripe instead of white */
+}
+
+table th {
+  background-color: rgba(255, 255, 255, 0.1);
+}
