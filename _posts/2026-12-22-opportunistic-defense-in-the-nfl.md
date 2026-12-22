@@ -1,4 +1,5 @@
 ---
+title: Opportunistic defense in the NFL
 permalink: /:title/
 ---
 
