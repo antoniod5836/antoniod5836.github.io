@@ -6,7 +6,7 @@ One of the nice things about working with sports data is that we can combine sta
 
 For example, here's an image to accompany an article about baseball analytics:
 
-![Baseball analytics](https://images.unsplash.com/photo-1508344928928-7165b0c0ecfc?w=1000)
+![Baseball analytics](/images/kevin.png)
 
 ## R code
 
