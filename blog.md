@@ -1,11 +1,8 @@
 
 
 
-# Sports Analytics
+# Exploring the intersection of statistics, data science, and sports
 
-Exploring the intersection of statistics, data science, and sports.
-
-This blog features articles on baseball analytics, basketball analytics, statistical modeling, and applications of machine learning and causal inference to sports.
 
 ## Recent Articles
 
