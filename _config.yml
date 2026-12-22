@@ -23,6 +23,8 @@ sass:
  #   link: "contact"
 
 nav:
+  - name: "About Me"
+    link: "/"
   - name: "Blog"
     link: "blog"
   - name: "CV"
