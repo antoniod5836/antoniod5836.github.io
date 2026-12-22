@@ -74,15 +74,15 @@ A player with no major-league plate appearances in the historical training data 
 
 For a particular outcome, let:
 
-- \(n_i\) be batter \(i\)'s number of plate appearances;
-- \(y_i\) be the number of times the outcome occurred;
-- \(\widehat p_i = y_i/n_i\) be the batter's observed rate;
-- \(\mu\) be the population-average rate for that outcome;
-- \(M\) be the estimated prior concentration, expressed on the scale of plate appearances.
+- $n_i$ be batter $i$'s number of plate appearances;
+- $y_i$ be the number of times the outcome occurred;
+- $\widehat p_i = y_i/n_i$ be the batter's observed rate;
+- $\mu$ be the population-average rate for that outcome;
+- $M$ be the estimated prior concentration, expressed on the scale of plate appearances.
 
 The adjusted rate is
 
-\[
+$$
 \widetilde p_i
 =
 \frac{y_i + M\mu}{n_i+M}
@@ -90,7 +90,7 @@ The adjusted rate is
 \frac{n_i}{n_i+M}\widehat p_i
 +
 \frac{M}{n_i+M}\mu.
-\]
+$$
 
 This expression makes the shrinkage explicit. The adjusted rate is a weighted average of the batter's observed rate and the population average. The batter-specific weight is \(n_i/(n_i+M)\), while the population-average weight is \(M/(n_i+M)\).
 
