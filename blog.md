@@ -19,8 +19,4 @@ This blog features articles on baseball analytics, basketball analytics, statist
 
 {{ post.excerpt }}
 
-[Read article]({{ post.url | relative_url }})
-
----
-
 {% endfor %}
