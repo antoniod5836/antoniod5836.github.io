@@ -1,9 +1,3 @@
----
-layout: post
-title: "Testing Images and Code in Sports Analytics"
-date: 2026-12-23
----
-
 # Testing Images and Code
 
 One of the nice things about working with sports data is that we can combine statistics, visualizations, and a little bit of code to better understand what's happening on the field.
