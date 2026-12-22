@@ -16,7 +16,15 @@ sass:
     style: compressed
     sass_dir: _sass
 
+#nav:
+ # - name: "CV"
+ #   link: "cv.pdf"
+ # - name: "Contact"
+ #   link: "contact"
+
 nav:
+  - name: "Blog"
+    link: "blog"
   - name: "CV"
     link: "cv.pdf"
   - name: "Contact"
