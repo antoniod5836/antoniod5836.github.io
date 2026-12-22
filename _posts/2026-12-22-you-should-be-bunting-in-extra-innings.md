@@ -1,4 +1,5 @@
 ---
+title: You should be bunting in extra innings
 permalink: /:title/
 ---
 
