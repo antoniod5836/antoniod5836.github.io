@@ -1,3 +1,7 @@
+---
+permalink: /:title/
+---
+
 # Empirical bayes for wOBA
 
 One of the nice things about working with sports data is that we can combine statistics, visualizations, and a little bit of code to better understand what's happening on the field.
