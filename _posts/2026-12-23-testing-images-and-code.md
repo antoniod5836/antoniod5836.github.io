@@ -33,6 +33,6 @@ print(batting_average)
 
 Plots generated in R can be saved as image files and included in the article.
 
-![Example batting average plot](/images/batting-average.png)
+![Example batting average plot](/images/batting-average.jpg)
 
 That's it! We can combine text, images, and code to make sports analytics articles more informative and engaging.
