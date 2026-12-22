@@ -3,7 +3,7 @@ permalink: /:title/
 ---
 
 
-# Projecting MLB Hitters with Empirical Bayes
+# Empirical Bayes for WOBA projections
 
 Projecting a hitter's future performance is difficult because observed batting outcomes combine underlying ability with considerable variation. A player who hits four home runs in his first 50 plate appearances may be an excellent power hitter, but that short stretch is not enough to establish his true home-run rate. Another player who hits none in the same number of plate appearances should not automatically be treated as a hitter with no power.
 
