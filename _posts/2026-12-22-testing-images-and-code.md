@@ -12,7 +12,7 @@ For example, here's an image to accompany an article about baseball analytics:
 
 We can also include R code directly in an article. Here's a simple example calculating batting averages:
 
-```r
+~~~r
 # Example batting data
 hits <- 145
 at_bats <- 500
@@ -21,7 +21,7 @@ at_bats <- 500
 batting_average <- hits / at_bats
 
 print(batting_average)
-```
+~~~
 
 ## Visualizing the results
 
