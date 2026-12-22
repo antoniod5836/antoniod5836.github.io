@@ -1,3 +1,7 @@
+---
+permalink: /:title/
+---
+
 
 # You should be bunting in extra innings.
 
