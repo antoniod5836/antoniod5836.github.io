@@ -1,5 +1,7 @@
 
-
+---
+permalink: /blog/
+---
 
 # Applications of data science to professional sports
 
