@@ -1,8 +1,5 @@
 
----
-layout: default
-title: "Sports Analytics Blog"
----
+
 
 # Sports Analytics
 
