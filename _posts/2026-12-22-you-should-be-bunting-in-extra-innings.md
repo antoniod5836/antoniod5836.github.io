@@ -10,7 +10,7 @@ permalink: /:title/
 
 Baseball has undergone a fundamental transformation over the past two decades. The rise of advanced analytics, commonly referred to as sabermetrics, has changed how teams evaluate players, construct lineups, and make strategic decisions.
 
-One of the most notable consequences has been the decline of the sacrifice bunt. For decades, bunting was considered an important component of so-called *small-ball*: an offensive strategy built around putting runners in scoring position, advancing them through aggressive base running, and manufacturing runs without relying exclusively on extra-base hits.
+One of the most notable consequences has been the decline of the sacrifice bunt. For decades, bunting was considered an important component of so-called *small ball*: an offensive strategy built around putting runners in scoring position, advancing them through aggressive base running, and manufacturing runs without relying exclusively on extra-base hits.
 However, modern statistical analysis challenged the effectiveness of this approach. An out is a valuable resource, and sacrificing one to advance a runner does not always generate enough additional run production to justify the cost. As a result bunting has become increasingly uncommon in modern Major League Baseball (MLB).
 
 But what happens when the rules of the game change? In 2020, MLB introduced a rule placing a runner on second base at the beginning of every extra inning. Often called the *ghost runner*, this rule was designed to increase offensive production and shorten games. This seemingly small change creates an interesting strategic question: Does bunting become a more effective strategy when a team begins an extra inning with a runner already in scoring position? In this article I use causal inference and machine learning methods to investigate whether bunting during the first plate appearance of an extra inning increases the home team's probability of winning.
@@ -30,7 +30,7 @@ A straightforward comparison between teams that bunt and teams that swing can be
 
 To address this problem, I frame the analysis as an observational causal inference study. The unit of analysis is a plate appearance, specifically the first plate appearance by the home team in an extra inning when the game remains tied following the away team's half-inning. The treatment is whether the batter bunts a ball into play or swings away. The outcome indicates whether the home team wins during that half-inning.
 
-The quantity of interest is the **average treatment effect (ATE)**: The difference between the probability of winning if the home team were to bunt and the probability of winning if the home team were to swing away. Of course, we can only observe what actually happened. We cannot simultaneously observe both possible outcomes for the same plate appearance. This is the fundamental problem of causal inference, and it motivates the statistical methods used in the analysis.
+The quantity of interest is the average treatment effect or ATE for short, the difference between the probability of winning if the home team were to bunt and the probability of winning if the home team were to swing away. Of course, we can only observe what actually happened. We cannot simultaneously observe both possible outcomes for the same plate appearance. This is the fundamental problem of causal inference, and it motivates the statistical methods used in the analysis. First, lets get started by getting the data together. 
 
 <details markdown="1">
 <summary>Show R Code</summary>
@@ -164,10 +164,8 @@ To estimate the causal effect of bunting, I use several approaches that account 
 
 These methods include:
 
-- **Inverse probability weighting (IPW):** Uses the estimated probability of bunting to reweight observations, attempting to create a more comparable population of plate appearances.
-- **Augmented inverse probability weighting (AIPW):** Combines propensity score weighting with an outcome regression model. Its doubly robust property allows consistent estimation when either the treatment or outcome model is correctly specified, under the relevant regularity conditions.
-- **Riesz regression:** Uses a regression-based approach to estimate the weighting function associated with the causal parameter.
-- **Calibrated debiased machine learning (CDML):** Incorporates machine learning and calibration techniques to address challenges associated with practical positivity violations.
+- Inverse probability weighting (IPW): Uses the estimated probability of bunting to re-weight observations, attempting to create a more comparable population of plate appearances.
+- Augmented inverse probability weighting (AIPW): Combines propensity score weighting with an outcome regression model. Its doubly robust property allows consistent estimation when either the treatment or outcome model is correctly specified provided certain assumptions hold. 
 
 The motivation for using multiple estimators is that observational data can present substantial modeling challenges. In particular, some combinations of player characteristics and game circumstances may make bunting extremely unlikely. These situations can create practical positivity problems, potentially destabilizing conventional inverse probability weighting estimators. Using several approaches allows us to examine whether the estimated effect is consistent across different estimation strategies.
 
@@ -248,8 +246,6 @@ The estimated average treatment effects were positive across all five approaches
 | Method | ATE | SE | 95% CI |
 | :--- | :---: | :---: | :---: |
 | Augmented inverse probability weighting (AIPW) | 0.13 | 0.03 | (0.06, 0.20) |
-| Calibrated debiased machine learning (CDML) | 0.12 | 0.02 | (0.08, 0.15) |
-| Riesz regression | 0.14 | 0.03 | (0.09, 0.19) |
 | Inverse probability weighting (IPW) | 0.14 | 0.04 | (0.06, 0.23) |
 | Naive sample means | 0.14 | 0.06 | (0.02, 0.27) |
 
@@ -257,13 +253,7 @@ The estimated average treatment effects were positive across all five approaches
 
 
 The results are particularly interesting because the estimated effects are relatively consistent across the different methods.
-
-The AIPW estimate suggests that bunting increases the home team's probability of winning by approximately **13 percentage points** compared with swinging away.
-
-The CDML estimate is similar, at approximately 12 percentage points.
-
-Furthermore, the machine learning-based approaches produce smaller standard errors than the naive comparison, suggesting that accounting for differences between plate appearances can improve statistical precision.
-
+The AIPW estimate suggests that bunting increases the home team's probability of winning by approximately 13 percentage points compared with swinging away. Furthermore, the machine learning-based approaches produce smaller standard errors than the naive comparison, suggesting that accounting for differences between plate appearances can improve statistical precision.
 Taken together, these findings suggest that bunting may be a considerably more effective strategy in extra innings under the current MLB rules than traditional evaluations of the sacrifice bunt would suggest.
 
 ## Can we trust the results?
