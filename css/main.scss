@@ -12,47 +12,6 @@ a {
   color: #4a78a3 !important;
 }
 
-/* R code blocks */
-.highlight {
-  background-color: #2b2b2b !important;
-  border: 1px solid #444 !important;
-  border-radius: 5px;
-  padding: 12px 16px;
-  overflow-x: auto;
-}
-
-.highlight pre {
-  background-color: transparent !important;
-  color: #f1f1f1 !important;
-  margin: 0;
-  padding: 0;
-}
-
-.highlight code {
-  background-color: transparent !important;
-  color: #f1f1f1 !important;
-}
-
-/* R syntax highlighting */
-.highlight .c1 {
-  color: #8b9b8b !important;
-}
-
-.highlight .n {
-  color: #9cdcfe !important;
-}
-
-.highlight .o {
-  color: #d4d4d4 !important;
-}
-
-.highlight .m {
-  color: #b5cea8 !important;
-}
-
-.highlight .p {
-  color: #d4d4d4 !important;
-}
 
 /* Blog table formatting */
 table {
@@ -96,52 +55,69 @@ table th {
   background-color: rgba(255, 255, 255, 0.1);
 }
 
-/* Code block background */
+/* R code blocks */
+.highlight {
+  background-color: #252526 !important;
+  border: 1px solid #444 !important;
+  border-radius: 6px;
+  padding: 16px;
+  overflow-x: auto;
+}
+
 .highlight pre {
-    background-color: #252526 !important;
-    color: #d4d4d4 !important;
-    padding: 16px;
-    border-radius: 6px;
-    overflow-x: auto;
-    font-size: 12px !important;
-    line-height: 1.4;
+  background: transparent !important;
+  color: #d4d4d4 !important;
+  margin: 0;
+  padding: 0;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+}
+
+.highlight code {
+  background: transparent !important;
+  font-size: inherit !important;
 }
 
 /* Comments */
 .highlight .c,
 .highlight .c1,
 .highlight .cm {
-    color: #808080 !important;
+  color: #808080 !important;
 }
 
 /* Keywords */
 .highlight .k,
 .highlight .kn,
 .highlight .kd {
-    color: #c586c0 !important;
+  color: #c586c0 !important;
 }
 
 /* Strings */
 .highlight .s,
 .highlight .s1,
 .highlight .s2 {
-    color: #ce9178 !important;
+  color: #ce9178 !important;
 }
 
 /* Numbers */
 .highlight .m,
 .highlight .mi,
 .highlight .mf {
-    color: #b5cea8 !important;
+  color: #b5cea8 !important;
 }
 
 /* Functions */
 .highlight .nf {
-    color: #dcdcaa !important;
+  color: #dcdcaa !important;
 }
 
-/* Variables and names */
+/* Variables */
 .highlight .n {
-    color: #9cdcfe !important;
+  color: #9cdcfe !important;
 }
 
+/* Operators and punctuation */
+.highlight .o,
+.highlight .p {
+  color: #d4d4d4 !important;
+}
