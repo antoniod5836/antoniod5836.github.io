@@ -87,4 +87,14 @@ table th {
 .highlight .s, .highlight .s1, .highlight .s2 { color: #b5bd68 !important; } /* Strings */
 .highlight .k, .highlight .kc, .highlight .kd { color: #b294bb !important; } /* Keywords */
 
+/* Functions & built-ins (broader Rouge coverage) */
+.highlight .nf,
+.highlight .nb,
+.highlight .fm,
+.highlight .nc,
+.highlight .kt {
+  color: #f0c674 !important;
+}
+
+
 
