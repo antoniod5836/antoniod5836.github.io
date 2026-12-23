@@ -4,7 +4,7 @@ permalink: /:title/
 ---
 
 
-# You should be bunting in extra innings.
+# You should be bunting in extra innings
 
 ## Introduction
 
