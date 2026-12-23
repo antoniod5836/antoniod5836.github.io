@@ -78,50 +78,13 @@ table th {
   font-size: inherit !important;
 }
 
-/* Comments */
-.highlight .c,
-.highlight .c1,
-.highlight .cm {
-  color: #808080 !important;
-}
+/* R syntax tokens (Rouge classes) */
+.highlight .c, .highlight .c1 { color: #6a9955; font-style: italic; } /* Comments (# ...) */
+.highlight .n, .highlight .nv { color: #9cdcfe; }                     /* Variables (hits, at_bats) */
+.highlight .nf                { color: #dcdcaa; }                     /* Functions (print, mean) */
+.highlight .o, .highlight .p  { color: #d4d4d4; }                     /* Operators & punctuation (<-, /, ()) */
+.highlight .m, .highlight .mf, .highlight .mi { color: #b5cea8; }     /* Numbers (145, 500) */
+.highlight .s, .highlight .s1, .highlight .s2 { color: #ce9178; }     /* Strings ("text") */
+.highlight .k, .highlight .kc, .highlight .kd { color: #569cd6; }     /* Keywords (TRUE, FALSE, NULL, function) */
 
-/* Keywords */
-.highlight .k,
-.highlight .kn,
-.highlight .kd {
-  color: #c586c0 !important;
-}
 
-/* Strings */
-.highlight .s,
-.highlight .s1,
-.highlight .s2 {
-  color: #ce9178 !important;
-}
-
-/* Numbers */
-.highlight .m,
-.highlight .mi,
-.highlight .mf {
-  color: #b5cea8 !important;
-}
-
-/* Functions */
-.highlight .nf {
-  color: #dcdcaa !important;
-}
-
-/* Variables */
-.highlight .n {
-  color: #9cdcfe !important;
-}
-
-/* Operators and punctuation */
-.highlight .o,
-.highlight .p {
-  color: #d4d4d4 !important;
-}
-
-.r-code .highlight span {
-    color: red !important;
-}
