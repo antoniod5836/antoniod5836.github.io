@@ -18,19 +18,21 @@ But what happens when the rules of the game change? In 2020, MLB introduced a ru
 
 Lets test the R code block. 
 
-
-<details>
+<details markdown="1">
 <summary>Show R Code</summary>
 
 ```r
+# Example batting data
 hits <- 145
 at_bats <- 500
+
+# Calculate batting average
 batting_average <- hits / at_bats
+
 print(batting_average)
 ```
 
 </details>
-
 ## Ghost runner 
 
 Under the current extra-inning rules each team begins its half-inning with a runner on second base. Consider a situation in which the away team fails to score in the top half of an extra inning. The game remains tied, and the home team comes to bat with a runner already on second. The home team now has an opportunity to win the game without necessarily recording a hit.
