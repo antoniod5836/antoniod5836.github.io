@@ -95,3 +95,51 @@ table tr:nth-child(even) {
 table th {
   background-color: rgba(255, 255, 255, 0.1);
 }
+
+/* Code block background */
+.highlight pre {
+    background-color: #252526 !important;
+    color: #d4d4d4 !important;
+    padding: 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+}
+
+/* Comments */
+.highlight .c,
+.highlight .c1,
+.highlight .cm {
+    color: #808080 !important;
+}
+
+/* Keywords */
+.highlight .k,
+.highlight .kn,
+.highlight .kd {
+    color: #c586c0 !important;
+}
+
+/* Strings */
+.highlight .s,
+.highlight .s1,
+.highlight .s2 {
+    color: #ce9178 !important;
+}
+
+/* Numbers */
+.highlight .m,
+.highlight .mi,
+.highlight .mf {
+    color: #b5cea8 !important;
+}
+
+/* Functions */
+.highlight .nf {
+    color: #dcdcaa !important;
+}
+
+/* Variables and names */
+.highlight .n {
+    color: #9cdcfe !important;
+}
+
