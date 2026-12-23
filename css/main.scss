@@ -80,7 +80,7 @@ table th {
 
 /* R syntax tokens (Rouge classes) */
 .highlight .c, .highlight .c1 { color: #6a9955; font-style: italic; } /* Comments (# ...) */
-.highlight .n, .highlight .nv { color: ##dc143c; }                     /* Variables (hits, at_bats) */
+.highlight .n, .highlight .nv { color: #dc143c; }                     /* Variables (hits, at_bats) */
 .highlight .nf                { color: #dcdcaa; }                     /* Functions (print, mean) */
 .highlight .o, .highlight .p  { color: #d4d4d4; }                     /* Operators & punctuation (<-, /, ()) */
 .highlight .m, .highlight .mf, .highlight .mi { color: #b5cea8; }     /* Numbers (145, 500) */
