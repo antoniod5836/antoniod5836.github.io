@@ -3,6 +3,9 @@ description: "Research on statistics, causal inference, and data science"
 url: "https://antoniod5836.github.io"
 baseurl: ""
 
+plugins:
+  - jekyll-sitemap
+
 markdown: kramdown
 highlighter: rouge
 kramdown:
