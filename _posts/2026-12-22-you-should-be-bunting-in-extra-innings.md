@@ -15,6 +15,22 @@ However, modern statistical analysis challenged the effectiveness of this approa
 
 But what happens when the rules of the game change? In 2020, MLB introduced a rule placing a runner on second base at the beginning of every extra inning. Often called the *ghost runner*, this rule was designed to increase offensive production and shorten games. This seemingly small change creates an interesting strategic question: Does bunting become a more effective strategy when a team begins an extra inning with a runner already in scoring position? In this article I use causal inference and machine learning methods to investigate whether bunting during the first plate appearance of an extra inning increases the home team's probability of winning.
 
+
+Lets test the R code block. 
+
+
+<details>
+<summary>Show R Code</summary>
+
+```r
+hits <- 145
+at_bats <- 500
+batting_average <- hits / at_bats
+print(batting_average)
+```
+
+</details>
+
 ## Ghost runner 
 
 Under the current extra-inning rules each team begins its half-inning with a runner on second base. Consider a situation in which the away team fails to score in the top half of an extra inning. The game remains tied, and the home team comes to bat with a runner already on second. The home team now has an opportunity to win the game without necessarily recording a hit.
