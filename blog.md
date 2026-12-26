@@ -2,9 +2,7 @@
 permalink: /blog/
 ---
 
-# Applications of data science to professional sports
-
-A collection of articles with .....  
+Applications of data science and statistics to questions in professional sports. 
 
 ## Recent Articles
 
