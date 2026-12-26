@@ -1,9 +1,9 @@
 ---
-title: Intro Test Post
+title: Intro test post
 permalink: /:title/
 ---
 
-# Intro Test Post
+# Intro test post
 
-## Intro Test Post
+## Intro test post
 
