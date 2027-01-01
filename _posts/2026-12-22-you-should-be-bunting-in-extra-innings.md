@@ -8,7 +8,7 @@ permalink: /:title/
 
 ## Introduction
 
-Baseball has undergone a transformation over the past two decades. The rise of advanced analytics, commonly referred to as sabermetrics, has changed how teams evaluate players, construct lineups, and make strategic decisions.
+Baseball has undergone a transformation over the past two decades. The rise of advanced analytics, commonly referred to as sabermetrics, has changed how teams evaluate players, construct lineups, and make strategic decisions both inside and outside of the game.
 
 One of the most notable consequences has been the decline of the sacrifice bunt. For decades, bunting was considered an important component of so-called small ball: an offensive strategy built around putting runners in scoring position, advancing them through aggressive base running, and manufacturing runs without relying exclusively on extra-base hits.
 However, modern statistical analysis challenged the effectiveness of this approach. An out is a valuable resource, and sacrificing one to advance a runner does not always generate enough additional run production to justify the cost. As a result bunting has become increasingly uncommon in modern Major League Baseball (MLB).
