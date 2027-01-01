@@ -6,11 +6,11 @@ permalink: /:title/
 
 # MLB teams should think about bunting in extra innings
 
+![MLB Bunt Balls in Play by Year](/images/bunt-attempts-by-year.png)
+
 ## Introduction
 
 In response to the COVID-19 pandemic Major League Baseball (MLB) instituted a series of sweeping rule changes to improve player safety, increase offensive production and decrease game time. Among the new rules was the introduction of the so-called ghost runner. Under the new rule set when a game goes to extra innings, instead of play continuing as normal, which ever team is at-bat now begins their half-inning with a runner already on second base, the ghost runner. The rationale behind this change is simple, by leading off with a runner already on second base there is a greater chance the team currently batting drives in a run, leading to a score change and a decisive result i.e. greater potential for offensive production and a shortened game time. On top of speeding up games which go to extra innings, we contend that the addition of the ghost runner also represents a new opportunity to employ the bunt. 
-
-![MLB Bunt Balls in Play by Year](/images/bunt-attempts-by-year.png)
 
 The bunt is a batted ball not swung at, but intentionally met with the bat and tapped slowly into the infield. When the bunt is executed effectively, the defense does not usually have time to react to both the player who put the ball in play and runners already on base now advancing. Typically, the player executing the bunt is thrown out at first base (a sacrifice), while the runners who were on base previously advance. Up to the early 2000's, the bunt was frequently employed and believed  to be a valuable tool by teams playing ``small-ball''. So called small-ball is an offensive strategy in which the batting team emphasizes placing runners on base and then advancing them to score runs without extra base hits. Individual player speed, aggressive base running and sacrifices, feature heavily while superior pitching is considered a prerequisite since games tend to be low scoring when the small-ball strategy is employed.    
 
