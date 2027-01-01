@@ -160,7 +160,7 @@ model_df <- last_pa %>%
 
 ## Estimation
 
-To estimate the causal effect of bunting, I use several approaches that account for differences between plate appearances in which a bunt is attempted and those in which the batter swings away.
+To estimate the causal effect of bunting, we use several approaches that account for differences between plate appearances in which a bunt is attempted and those in which the batter swings away.
 
 These methods include:
 
