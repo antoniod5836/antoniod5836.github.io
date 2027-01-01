@@ -167,7 +167,7 @@ These methods include:
 - Inverse probability weighting (IPW): Uses the estimated probability of bunting to re-weight observations, attempting to create a more comparable population of plate appearances.
 - Augmented inverse probability weighting (AIPW): Combines propensity score weighting with an outcome regression model. Its doubly robust property allows consistent estimation when either the treatment or outcome model is correctly specified provided certain assumptions hold. 
 
-The motivation for using multiple estimators is that observational data can present substantial modeling challenges. In particular, some combinations of player characteristics and game circumstances may make bunting extremely unlikely. These situations can create practical positivity problems, potentially destabilizing conventional inverse probability weighting estimators. Using several approaches allows us to examine whether the estimated effect is consistent across different estimation strategies.
+The motivation for using multiple estimators is that observational data can present substantial modeling challenges. In particular, some combinations of player characteristics and game circumstances may make bunting extremely unlikely. These situations can create practical positivity problems, potentially destabilizing conventional inverse probability weighting estimators. Using several approaches allows us to examine whether the estimated effect is consistent across different estimation strategies. We can calculate the desired quantities using the below R code. 
 
 
 
